@@ -265,7 +265,7 @@ color:var(--accent);
 font-size:14px
 }
 
-/* YouTube FEATURED THUMBNAILS */
+/* FEATURED PROJECT */
 .featured{
 display:grid;
 grid-template-columns:1.15fr .85fr;
@@ -289,6 +289,43 @@ width:100%;
 height:100%;
 object-fit:cover;
 display:block
+}
+
+/* VITALYZE FEATURED VIDEO */
+.featured-vitalyze{
+display:grid;
+grid-template-columns:.85fr 1.15fr;
+gap:26px;
+background:#fff;
+border:1px solid var(--border);
+border-radius:20px;
+overflow:hidden;
+box-shadow:var(--shadow)
+}
+
+.featured-vitalyze .vitalyze-media{
+background:#111;
+display:flex;
+align-items:center;
+justify-content:center;
+overflow:hidden;
+min-height:520px
+}
+
+.featured-vitalyze .vitalyze-media video{
+height:100%;
+max-height:620px;
+width:100%;
+display:block;
+object-fit:contain;
+background:#111
+}
+
+.featured-vitalyze .featured-body{
+padding:34px;
+display:flex;
+flex-direction:column;
+justify-content:center
 }
 
 .featured-body{
@@ -473,6 +510,7 @@ gap:20px
 
 .hero,
 .featured,
+.featured-vitalyze,
 .about{
 grid-template-columns:1fr
 }
@@ -490,8 +528,18 @@ grid-template-columns:repeat(2,1fr)
 grid-template-columns:1fr 1fr
 }
 
-.featured-body{
+.featured-body,
+.featured-vitalyze .featured-body{
 padding:26px
+}
+
+.featured-vitalyze .vitalyze-media{
+min-height:0;
+max-height:650px
+}
+
+.featured-vitalyze .vitalyze-media video{
+max-height:650px
 }
 
 .navlinks{display:none}
@@ -527,6 +575,18 @@ grid-template-columns:1fr
 .hero-photo{
 width:100%;
 max-width:330px
+}
+
+.featured-vitalyze .vitalyze-media{
+min-height:0
+}
+
+.featured-vitalyze .vitalyze-media video{
+width:100%;
+height:auto;
+max-height:none;
+aspect-ratio:9/16;
+object-fit:contain
 }
 
 .contact{padding:32px 24px}
@@ -625,6 +685,68 @@ A mix of commercial AI video work and YouTube projects with real audience result
 </div>
 
 
+<!-- FEATURED VITALYZE PROJECT -->
+
+<div class="featured-vitalyze">
+
+<div class="vitalyze-media">
+
+<video
+controls
+preload="metadata"
+poster="assets/vitalyze-3pm.jpg"
+playsinline
+>
+
+<source
+src="assets/vitalyze-3pm.mp4"
+type="video/mp4"
+>
+
+Your browser does not support the video tag.
+
+</video>
+
+</div>
+
+<div class="featured-body">
+
+<div class="label">
+Featured • AI UGC Advertisement
+</div>
+
+<h3>
+The 3 PM Slump — VITALYZE Hydration
+</h3>
+
+<p>
+A conversational AI UGC hydration ad built around a relatable afternoon-slump problem, personal routine and natural product demonstration. Designed to feel authentic, social-first and creator-led rather than like a traditional commercial.
+</p>
+
+<div class="meta">
+
+<span class="pill">AI UGC</span>
+<span class="pill">Product Ad</span>
+<span class="pill">Veo</span>
+<span class="pill">Short-form</span>
+
+</div>
+
+<a
+class="link"
+href="#work"
+>
+Featured Project →
+</a>
+
+</div>
+
+</div>
+
+
+<div style="height:24px"></div>
+
+
 <!-- FEATURED YOUTUBE PROJECT -->
 
 <div class="featured">
@@ -697,7 +819,7 @@ Watch Project →
 
 <div class="media vertical">
 
-<video controls preload="metadata" poster="assets/ugc-ad.jpg">
+<video controls preload="metadata" poster="assets/ugc-ad.jpg" playsinline>
 
 <source
 src="assets/ugc-ad.mp4"
@@ -741,7 +863,7 @@ Short-form AI UGC advertising created for social-first product promotion, combin
 
 <div class="media video-horizontal">
 
-<video controls preload="metadata" poster="assets/ai-commercial-ad.jpg">
+<video controls preload="metadata" poster="assets/ai-commercial-ad.jpg" playsinline>
 
 <source
 src="assets/ai-commercial-ad.mp4"
@@ -785,7 +907,7 @@ A 68-second commercial-style AI production built around cinematic product and li
 
 <div class="media vertical">
 
-<video controls preload="metadata" poster="assets/music-video-ad.jpg">
+<video controls preload="metadata" poster="assets/music-video-ad.jpg" playsinline>
 
 <source
 src="assets/music-video-ad.mp4"
@@ -1060,6 +1182,7 @@ A horror short demonstrating a different visual style and narrative approach.
 controls
 preload="metadata"
 poster="assets/ai-horror-short.jpg"
+playsinline
 >
 
 <source
