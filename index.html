@@ -287,6 +287,43 @@ object-fit:cover;
 display:block
 }
 
+/* FEATURED ADAG CINEMATIC COMMERCIAL */
+.featured-adag{
+display:grid;
+grid-template-columns:.85fr 1.15fr;
+gap:26px;
+background:#fff;
+border:1px solid var(--border);
+border-radius:20px;
+overflow:hidden;
+box-shadow:var(--shadow)
+}
+
+.featured-adag .adag-media{
+background:#080d16;
+display:flex;
+align-items:center;
+justify-content:center;
+overflow:hidden;
+min-height:520px
+}
+
+.featured-adag .adag-media video{
+width:100%;
+height:100%;
+max-height:650px;
+display:block;
+object-fit:contain;
+background:#080d16
+}
+
+.featured-adag .featured-body{
+padding:34px;
+display:flex;
+flex-direction:column;
+justify-content:center
+}
+
 /* FEATURED VITALYZE / VOLT */
 .featured-vitalyze{
 display:grid;
@@ -297,6 +334,19 @@ border:1px solid var(--border);
 border-radius:20px;
 overflow:hidden;
 box-shadow:var(--shadow)
+}
+
+.featured-adag{
+grid-template-columns:1fr
+}
+
+.featured-adag .adag-media{
+min-height:0;
+max-height:650px
+}
+
+.featured-adag .adag-media video{
+max-height:650px
 }
 
 .featured-vitalyze .vitalyze-media{
@@ -529,6 +579,18 @@ grid-template-columns:1fr 1fr
 padding:26px
 }
 
+.featured-adag .adag-media{
+min-height:0
+}
+
+.featured-adag .adag-media video{
+width:100%;
+height:auto;
+max-height:none;
+aspect-ratio:9/16;
+object-fit:contain
+}
+
 .featured-vitalyze .vitalyze-media{
 min-height:0;
 max-height:650px
@@ -679,6 +741,42 @@ A mix of commercial AI video work and YouTube projects with real audience result
 </p>
 
 </div>
+
+
+<!-- FEATURED ADAG CINEMATIC COMMERCIAL -->
+<div class="featured-adag">
+
+<div class="adag-media">
+<video controls preload="metadata" poster="assets/adag-commercial-thumbnail-9x16.png" playsinline>
+<source src="assets/adag-cinematic-commercial.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+</div>
+
+<div class="featured-body">
+<div class="label">Featured • Spec Advertisement • Cinematic AI Commercial</div>
+
+<h3>Advanced Digital Automotive Group — The Digital Engine</h3>
+
+<p>
+A cinematic concept advertisement created for Advanced Digital Automotive Group, a digital marketing agency serving automotive repair businesses. The film combines AI-generated character performances, cinematic automotive environments, digital visual effects, motion graphics, dynamic camera direction and sound design to communicate how stronger online visibility can help repair shops generate more calls and booked repair orders.
+</p>
+
+<div class="meta">
+<span class="pill">Cinematic AI Video</span>
+<span class="pill">Creative Direction</span>
+<span class="pill">AI Character Consistency</span>
+<span class="pill">VFX & Motion Graphics</span>
+<span class="pill">Sound Design</span>
+<span class="pill">Spec Commercial</span>
+</div>
+
+<p><strong>Tools:</strong> OmniFlash 1.2, Google Flow / Veo 3, Filmora and Adobe After Effects.</p>
+</div>
+
+</div>
+
+<div style="height:24px"></div>
 
 
 <!-- NEW: TITANIC HISTORICAL TIME-TRAVEL VLOG -->
