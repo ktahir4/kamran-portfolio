@@ -290,28 +290,35 @@ display:block
 /* FEATURED ADAG CINEMATIC COMMERCIAL */
 .featured-adag{
 display:grid;
-grid-template-columns:.85fr 1.15fr;
-gap:26px;
+grid-template-columns:minmax(260px,360px) minmax(0,1fr);
+gap:30px;
+align-items:center;
 background:#fff;
 border:1px solid var(--border);
 border-radius:20px;
 overflow:hidden;
-box-shadow:var(--shadow)
+box-shadow:var(--shadow);
+padding:22px
 }
 
 .featured-adag .adag-media{
+width:100%;
+max-width:360px;
+aspect-ratio:9/16;
+margin:0 auto;
 background:#080d16;
 display:flex;
 align-items:center;
 justify-content:center;
 overflow:hidden;
-min-height:520px
+border-radius:12px
 }
 
 .featured-adag .adag-media video{
 width:100%;
 height:100%;
-max-height:650px;
+max-height:none;
+aspect-ratio:9/16;
 display:block;
 object-fit:contain;
 background:#080d16
@@ -336,17 +343,18 @@ overflow:hidden;
 box-shadow:var(--shadow)
 }
 
-.featured-adag{
-grid-template-columns:1fr
-}
-
 .featured-adag .adag-media{
 min-height:0;
-max-height:650px
+max-height:none;
+aspect-ratio:9/16
 }
 
 .featured-adag .adag-media video{
-max-height:650px
+width:100%;
+height:100%;
+max-height:none;
+aspect-ratio:9/16;
+object-fit:contain
 }
 
 .featured-vitalyze .vitalyze-media{
@@ -554,6 +562,11 @@ gap:20px
 
 @media(max-width:900px){
 
+.featured-adag{
+grid-template-columns:1fr;
+gap:22px
+}
+
 .hero,
 .featured,
 .featured-vitalyze,
@@ -580,12 +593,15 @@ padding:26px
 }
 
 .featured-adag .adag-media{
-min-height:0
+width:min(100%,340px);
+max-width:340px;
+min-height:0;
+aspect-ratio:9/16
 }
 
 .featured-adag .adag-media video{
 width:100%;
-height:auto;
+height:100%;
 max-height:none;
 aspect-ratio:9/16;
 object-fit:contain
@@ -777,7 +793,6 @@ A cinematic concept advertisement created for Advanced Digital Automotive Group,
 </div>
 
 <div style="height:24px"></div>
-
 
 <!-- NEW: TITANIC HISTORICAL TIME-TRAVEL VLOG -->
 
