@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -286,7 +287,7 @@ object-fit:cover;
 display:block
 }
 
-/* FEATURED ADAG CAMPAIGN — TWO VERTICAL ADS */
+/* FEATURED ADAG CAMPAIGN */
 .featured-adag{
 display:grid;
 grid-template-columns:minmax(340px,480px) minmax(0,1fr);
@@ -350,7 +351,6 @@ justify-content:center
 }
 
 /* FEATURED VITALYZE / VOLT */
-
 .featured-vitalyze{
 display:grid;
 grid-template-columns:.85fr 1.15fr;
@@ -419,6 +419,40 @@ margin:8px 0 14px
 color:var(--muted);
 font-size:16px
 }
+
+/* FEATURED KAVE COMMERCIAL */
+.featured-kave{
+display:grid;
+grid-template-columns:minmax(260px,380px) minmax(0,1fr);
+gap:32px;
+align-items:center;
+background:#fff;
+border:1px solid var(--border);
+border-radius:20px;
+overflow:hidden;
+box-shadow:var(--shadow);
+padding:24px
+}
+
+.kave-media{
+width:100%;
+max-width:360px;
+aspect-ratio:9/16;
+margin:auto;
+background:#111;
+border-radius:12px;
+overflow:hidden
+}
+
+.kave-media video{
+width:100%;
+height:100%;
+display:block;
+object-fit:contain;
+background:#111
+}
+
+.featured-kave .featured-body{padding:24px}
 
 .stats{
 display:flex;
@@ -641,8 +675,16 @@ max-height:650px
 max-height:650px
 }
 
-.navlinks{display:none}
+.featured-kave{
+grid-template-columns:1fr;
+gap:20px
+}
 
+.kave-media{
+width:min(100%,340px)
+}
+
+.navlinks{display:none}
 }
 
 @media(max-width:620px){
@@ -688,6 +730,10 @@ aspect-ratio:9/16;
 object-fit:contain
 }
 
+.featured-kave{padding:14px}
+
+.featured-kave .featured-body{padding:12px}
+
 .contact{padding:32px 24px}
 
 .contact h2{font-size:38px}
@@ -706,87 +752,75 @@ margin-top:8px
 <body>
 
 <div class="container">
-
 <nav class="nav">
-
 <a class="brand" href="#top">KAMRAN TAHIR</a>
-
 <div class="navlinks">
 <a href="#work">Work</a>
 <a href="#services">Services</a>
 <a href="#about">About</a>
 <a href="#contact">Contact</a>
 </div>
-
 <a class="navcta" href="#contact">Hire Me</a>
-
 </nav>
-
 </div>
 
 <main id="top">
 
 <section class="container hero">
-
 <div>
-
-<div class="eyebrow">
-AI VIDEO CREATOR • VIDEO EDITOR
-</div>
-
-<h1>
-I turn ideas into <span>high-impact video.</span>
-</h1>
-
-<p>
-AI-powered UGC ads, product commercials, cinematic documentaries and short-form storytelling — created with AI generation and professional editing.
-</p>
-
+<div class="eyebrow">AI VIDEO CREATOR • VIDEO EDITOR</div>
+<h1>I turn ideas into <span>high-impact video.</span></h1>
+<p>AI-powered UGC ads, product commercials, cinematic documentaries and short-form storytelling — created with AI generation and professional editing.</p>
 <div class="buttons">
-
-<a class="btn primary" href="#work">
-View My Work ↓
-</a>
-
-<a class="btn secondary" href="#contact">
-Let's Work Together
-</a>
-
+<a class="btn primary" href="#work">View My Work ↓</a>
+<a class="btn secondary" href="#contact">Let's Work Together</a>
 </div>
-
 </div>
 
 <div class="hero-photo">
 <img src="assets/kamran-profile-crop.jpg" alt="Kamran Tahir — AI Video Creator and Video Editor">
 </div>
-
 </section>
 
-
 <section class="section alt" id="work">
-
 <div class="container">
 
 <div class="section-head">
-
 <div>
-
 <div class="label">Selected work</div>
-
 <h2>Proof, not just promises.</h2>
-
+</div>
+<p>A mix of commercial AI video work and YouTube projects with real audience results.</p>
 </div>
 
-<p>
-A mix of commercial AI video work and YouTube projects with real audience results.
-</p>
-
+<!-- FEATURED KAVE END OF YEAR SALE COMMERCIAL -->
+<div class="featured-kave">
+<div class="kave-media">
+<video controls preload="metadata" poster="assets/kave-end-of-year-sale.png" playsinline>
+<source src="assets/kave-end-of-year-sale.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+</div>
+<div class="featured-body">
+<div class="label">Featured • AI Commercial • Spec Advertisement</div>
+<h3>Kave — End of Year Sale</h3>
+<p>A 25-second AI-generated luxury furniture commercial built around a living-room transformation. Featuring cinematic interior visuals, a consistent AI-generated character and furniture, elegant product presentation, voiceover, music and a branded sale reveal.</p>
+<div class="meta">
+<span class="pill">AI Commercial</span>
+<span class="pill">Google Flow</span>
+<span class="pill">Cinematic Storytelling</span>
+<span class="pill">Product Advertising</span>
+<span class="pill">AI Video Generation</span>
+<span class="pill">Sound Design</span>
+</div>
+<p><strong>Tools:</strong> ChatGPT, Google Flow (Omni Flash 1.2), Filmora 14.</p>
+</div>
 </div>
 
+<div style="height:24px"></div>
 
 <!-- FEATURED ADAG CAMPAIGN — TWO ADS FOR THE SAME BRAND -->
 <div class="featured-adag">
-
 <div class="adag-videos">
 
 <div class="adag-video-item">
@@ -813,13 +847,8 @@ Your browser does not support the video tag.
 
 <div class="featured-body">
 <div class="label">Featured • Spec Advertisement • Two Creative Directions</div>
-
 <h3>Advanced Digital Automotive Group — Creative Campaign</h3>
-
-<p>
-Two complementary concept advertisements created for Advanced Digital Automotive Group, a digital marketing agency serving automotive repair businesses. The first takes a cinematic, brand-led approach; the second uses a faster, action-driven style with dynamic visuals and energetic pacing. Together, they demonstrate different creative directions for communicating how stronger online visibility can help repair shops generate more calls and booked repair orders.
-</p>
-
+<p>Two complementary concept advertisements created for Advanced Digital Automotive Group, a digital marketing agency serving automotive repair businesses. The first takes a cinematic, brand-led approach; the second uses a faster, action-driven style with dynamic visuals and energetic pacing. Together, they demonstrate different creative directions for communicating how stronger online visibility can help repair shops generate more calls and booked repair orders.</p>
 <div class="meta">
 <span class="pill">Cinematic AI Video</span>
 <span class="pill">Creative Direction</span>
@@ -828,885 +857,351 @@ Two complementary concept advertisements created for Advanced Digital Automotive
 <span class="pill">Sound Design</span>
 <span class="pill">Spec Commercial</span>
 </div>
-
 <p><strong>Tools:</strong> OmniFlash 1.2, Google Flow / Veo 3, Filmora and Adobe After Effects.</p>
 </div>
-
 </div>
 
 <div style="height:24px"></div>
 
-<!-- NEW: TITANIC HISTORICAL TIME-TRAVEL VLOG -->
-
+<!-- TITANIC HISTORICAL TIME-TRAVEL VLOG -->
 <div class="featured">
-
 <div class="thumb">
 <a href="https://youtu.be/oxbpyrvRJIA" target="_blank" rel="noopener">
-<img
-src="assets/titanic-time-travel.jpg"
-alt="I Travelled to the Titanic in 1912 — AI historical time-travel vlog thumbnail"
->
+<img src="assets/titanic-time-travel.jpg" alt="I Travelled to the Titanic in 1912 — AI historical time-travel vlog thumbnail">
 </a>
 </div>
-
 <div class="featured-body">
-
-<div class="label">
-Featured • AI Historical Time-Travel Vlog
-</div>
-
-<h3>
-I Travelled to the Titanic in 1912! (VLOG)
-</h3>
-
-<p>
-A character-driven AI historical time-travel experience following Clara Bennett aboard the RMS Titanic in 1912. Created with AI-generated scenes, consistent main-character design, historically inspired environments, cinematic visual storytelling, narration, sound design and professional long-form editing.
-</p>
-
+<div class="label">Featured • AI Historical Time-Travel Vlog</div>
+<h3>I Travelled to the Titanic in 1912! (VLOG)</h3>
+<p>A character-driven AI historical time-travel experience following Clara Bennett aboard the RMS Titanic in 1912. Created with AI-generated scenes, consistent main-character design, historically inspired environments, cinematic visual storytelling, narration, sound design and professional long-form editing.</p>
 <div class="meta">
 <span class="pill">AI Video Generation</span>
 <span class="pill">Character Consistency</span>
 <span class="pill">Historical Storytelling</span>
 <span class="pill">Long-form Editing</span>
 </div>
-
-<a
-class="link"
-href="https://youtu.be/oxbpyrvRJIA"
-target="_blank"
-rel="noopener"
->
-Watch Project →
-</a>
-
+<a class="link" href="https://youtu.be/oxbpyrvRJIA" target="_blank" rel="noopener">Watch Project →</a>
 </div>
-
 </div>
 
 <div style="height:24px"></div>
 
-
-<!-- NEW: BEFORE THE ICE PREHISTORIC DOCUMENTARY -->
-
+<!-- BEFORE THE ICE PREHISTORIC DOCUMENTARY -->
 <div class="featured">
-
 <div class="thumb">
 <a href="https://youtu.be/-ln2PTE68Us" target="_blank" rel="noopener">
-<img
-src="assets/before-the-ice.jpg"
-alt="Before the Ice — prehistoric documentary thumbnail"
->
+<img src="assets/before-the-ice.jpg" alt="Before the Ice — prehistoric documentary thumbnail">
 </a>
 </div>
-
 <div class="featured-body">
-
-<div class="label">
-Featured • Prehistoric AI Documentary
-</div>
-
-<h3>
-Before the Ice — A Prehistoric World
-</h3>
-
-<p>
-A long-form prehistoric documentary created with AI-generated visuals and cinematic storytelling. The project brings an ancient world to life through consistent visual direction, prehistoric environments and creatures, narration, sound design and professional editing.
-</p>
-
+<div class="label">Featured • Prehistoric AI Documentary</div>
+<h3>Before the Ice — A Prehistoric World</h3>
+<p>A long-form prehistoric documentary created with AI-generated visuals and cinematic storytelling. The project brings an ancient world to life through consistent visual direction, prehistoric environments and creatures, narration, sound design and professional editing.</p>
 <div class="meta">
 <span class="pill">Prehistoric Documentary</span>
 <span class="pill">AI Video Generation</span>
 <span class="pill">Visual Consistency</span>
 <span class="pill">Long-form Editing</span>
 </div>
-
-<a
-class="link"
-href="https://youtu.be/-ln2PTE68Us"
-target="_blank"
-rel="noopener"
->
-Watch Project →
-</a>
-
+<a class="link" href="https://youtu.be/-ln2PTE68Us" target="_blank" rel="noopener">Watch Project →</a>
 </div>
-
 </div>
 
 <div style="height:24px"></div>
 
-
 <!-- FEATURED VITALYZE PROJECT -->
-
 <div class="featured-vitalyze">
-
 <div class="vitalyze-media">
-
-<video
-controls
-preload="metadata"
-poster="assets/vitalyze-3pm.jpg"
-playsinline
->
-
-<source
-src="assets/vitalyze-3pm.mp4"
-type="video/mp4"
->
-
+<video controls preload="metadata" poster="assets/vitalyze-3pm.jpg" playsinline>
+<source src="assets/vitalyze-3pm.mp4" type="video/mp4">
 Your browser does not support the video tag.
-
 </video>
-
 </div>
-
 <div class="featured-body">
-
-<div class="label">
-Featured • AI UGC Advertisement
-</div>
-
-<h3>
-The 3 PM Slump — VITALYZE Hydration
-</h3>
-
-<p>
-A conversational AI UGC hydration ad built around a relatable afternoon-slump problem, personal routine and natural product demonstration. Designed to feel authentic, social-first and creator-led rather than like a traditional commercial.
-</p>
-
+<div class="label">Featured • AI UGC Advertisement</div>
+<h3>The 3 PM Slump — VITALYZE Hydration</h3>
+<p>A conversational AI UGC hydration ad built around a relatable afternoon-slump problem, personal routine and natural product demonstration. Designed to feel authentic, social-first and creator-led rather than like a traditional commercial.</p>
 <div class="meta">
-
 <span class="pill">AI UGC</span>
 <span class="pill">Product Ad</span>
 <span class="pill">Veo</span>
 <span class="pill">Short-form</span>
-
 </div>
-
-<a
-class="link"
-href="#work"
->
-Featured Project →
-</a>
-
+<a class="link" href="#work">Featured Project →</a>
 </div>
-
 </div>
-
 
 <div style="height:24px"></div>
 
-
 <!-- FEATURED VOLT ENERGY PROJECT -->
-
 <div class="featured-vitalyze">
-
 <div class="vitalyze-media">
-
-<video
-controls
-preload="metadata"
-poster="assets/volt-energy.jpg"
-playsinline
->
-
-<source
-src="assets/volt-energy.mp4"
-type="video/mp4"
->
-
+<video controls preload="metadata" poster="assets/volt-energy.jpg" playsinline>
+<source src="assets/volt-energy.mp4" type="video/mp4">
 Your browser does not support the video tag.
-
 </video>
-
 </div>
-
 <div class="featured-body">
-
-<div class="label">
-Featured • AI Commercial
-</div>
-
-<h3>
-VOLT Energy — Cinematic Product Commercial
-</h3>
-
-<p>
-A premium AI-generated energy drink commercial created without actors or UGC. Built around cinematic product cinematography, realistic carbonation, condensation, ice, liquid movement, atmospheric lighting, and high-end visual storytelling. Designed to showcase how a simple product image can be transformed into a polished commercial advertisement.
-</p>
-
+<div class="label">Featured • AI Commercial</div>
+<h3>VOLT Energy — Cinematic Product Commercial</h3>
+<p>A premium AI-generated energy drink commercial created without actors or UGC. Built around cinematic product cinematography, realistic carbonation, condensation, ice, liquid movement, atmospheric lighting, and high-end visual storytelling. Designed to showcase how a simple product image can be transformed into a polished commercial advertisement.</p>
 <div class="meta">
-
 <span class="pill">Product Commercial</span>
 <span class="pill">Cinematic AI</span>
 <span class="pill">AI Video</span>
 <span class="pill">Advertising</span>
-
 </div>
-
-<a
-class="link"
-href="#work"
->
-Featured Project →
-</a>
-
+<a class="link" href="#work">Featured Project →</a>
 </div>
-
 </div>
-
 
 <div style="height:24px"></div>
-
 
 <!-- FEATURED YOUTUBE PROJECT -->
-
 <div class="featured">
-
 <div class="thumb">
 <a href="https://youtu.be/1S5rsPil3fs" target="_blank" rel="noopener">
-<img
-src="assets/vegas-429k.jpg"
-alt="The Great Las Vegas Heist thumbnail"
->
+<img src="assets/vegas-429k.jpg" alt="The Great Las Vegas Heist thumbnail">
 </a>
 </div>
-
 <div class="featured-body">
-
-<div class="label">
-Featured • AI Documentary
-</div>
-
-<h3>
-The Great Las Vegas Heist
-</h3>
-
-<p>
-A long-form AI-assisted true-crime documentary about the $3.1 million Las Vegas armored-car heist. Built around cinematic AI visuals, storytelling, narration and professional editing.
-</p>
-
+<div class="label">Featured • AI Documentary</div>
+<h3>The Great Las Vegas Heist</h3>
+<p>A long-form AI-assisted true-crime documentary about the $3.1 million Las Vegas armored-car heist. Built around cinematic AI visuals, storytelling, narration and professional editing.</p>
 <div class="stats">
-
-<div class="stat">
-<strong>429K+</strong>
-<span>VIEWS</span>
+<div class="stat"><strong>429K+</strong><span>VIEWS</span></div>
+<div class="stat"><strong>42.2K</strong><span>WATCH HOURS</span></div>
+<div class="stat"><strong>841+</strong><span>SUBSCRIBERS</span></div>
 </div>
-
-<div class="stat">
-<strong>42.2K</strong>
-<span>WATCH HOURS</span>
+<a class="link" href="https://youtu.be/1S5rsPil3fs" target="_blank" rel="noopener">Watch Project →</a>
 </div>
-
-<div class="stat">
-<strong>841+</strong>
-<span>SUBSCRIBERS</span>
 </div>
-
-</div>
-
-<a
-class="link"
-href="https://youtu.be/1S5rsPil3fs"
-target="_blank"
-rel="noopener"
->
-Watch Project →
-</a>
-
-</div>
-
-</div>
-
 
 <div style="height:24px"></div>
-
 
 <div class="grid">
 
-
 <!-- UGC AD -->
-
 <article class="card">
-
 <div class="media vertical">
-
 <video controls preload="metadata" poster="assets/ugc-ad.jpg" playsinline>
-
-<source
-src="assets/ugc-ad.mp4"
-type="video/mp4"
->
-
+<source src="assets/ugc-ad.mp4" type="video/mp4">
 </video>
-
 </div>
-
 <div class="cardbody">
-
-<div class="label">
-AI UGC • ADVERTISING
-</div>
-
-<h3>
-AI UGC Product Ad
-</h3>
-
-<p>
-Short-form AI UGC advertising created for social-first product promotion, combining generated visuals, performance and editing.
-</p>
-
+<div class="label">AI UGC • ADVERTISING</div>
+<h3>AI UGC Product Ad</h3>
+<p>Short-form AI UGC advertising created for social-first product promotion, combining generated visuals, performance and editing.</p>
 <div class="meta">
-
 <span class="pill">UGC Ads</span>
 <span class="pill">Short-form</span>
 <span class="pill">AI Video</span>
-
 </div>
-
 </div>
-
 </article>
 
-
 <!-- AI COMMERCIAL -->
-
 <article class="card">
-
 <div class="media video-horizontal">
-
 <video controls preload="metadata" poster="assets/ai-commercial-ad.jpg" playsinline>
-
-<source
-src="assets/ai-commercial-ad.mp4"
-type="video/mp4"
->
-
+<source src="assets/ai-commercial-ad.mp4" type="video/mp4">
 </video>
-
 </div>
-
 <div class="cardbody">
-
-<div class="label">
-AI COMMERCIAL • PRODUCT AD
-</div>
-
-<h3>
-Cinematic AI Commercial
-</h3>
-
-<p>
-A 68-second commercial-style AI production built around cinematic product and lifestyle visuals.
-</p>
-
+<div class="label">AI COMMERCIAL • PRODUCT AD</div>
+<h3>Cinematic AI Commercial</h3>
+<p>A 68-second commercial-style AI production built around cinematic product and lifestyle visuals.</p>
 <div class="meta">
-
 <span class="pill">Product Ads</span>
 <span class="pill">Commercial</span>
 <span class="pill">AI Video</span>
-
 </div>
-
 </div>
-
 </article>
 
-
 <!-- MUSIC VIDEO -->
-
 <article class="card">
-
 <div class="media vertical">
-
 <video controls preload="metadata" poster="assets/music-video-ad.jpg" playsinline>
-
-<source
-src="assets/music-video-ad.mp4"
-type="video/mp4"
->
-
+<source src="assets/music-video-ad.mp4" type="video/mp4">
 </video>
-
 </div>
-
 <div class="cardbody">
-
-<div class="label">
-AI MUSIC VIDEO • AD
-</div>
-
-<h3>
-AI Music Video Advertisement
-</h3>
-
-<p>
-A cinematic AI-generated music video advertisement combining AI characters, lifestyle visuals, dynamic camera work and professional editing.
-</p>
-
+<div class="label">AI MUSIC VIDEO • AD</div>
+<h3>AI Music Video Advertisement</h3>
+<p>A cinematic AI-generated music video advertisement combining AI characters, lifestyle visuals, dynamic camera work and professional editing.</p>
 <div class="meta">
-
 <span class="pill">AI Video</span>
 <span class="pill">Music Video</span>
 <span class="pill">Advertising</span>
-
 </div>
-
 </div>
-
 </article>
-
 
 <!-- YOUTUBE: PUDDING -->
-
 <article class="card">
-
 <div class="media">
 <a href="https://youtu.be/cFmQ9YCNBuY" target="_blank" rel="noopener">
-<img
-src="assets/pudding-800k.jpg"
-alt="The Engineer Who Legally Stole $800,000"
->
+<img src="assets/pudding-800k.jpg" alt="The Engineer Who Legally Stole $800,000">
 </a>
 </div>
-
 <div class="cardbody">
-
-<div class="label">
-AI DOCUMENTARY
-</div>
-
-<h3>
-The Engineer Who Legally Stole $800,000
-</h3>
-
-<p>
-Faceless humanoid AI documentary storytelling with cinematic scenes, narration and editing.
-</p>
-
+<div class="label">AI DOCUMENTARY</div>
+<h3>The Engineer Who Legally Stole $800,000</h3>
+<p>Faceless humanoid AI documentary storytelling with cinematic scenes, narration and editing.</p>
 <div class="stats">
-
-<div class="stat">
-<strong>114K+</strong>
-<span>VIEWS</span>
+<div class="stat"><strong>114K+</strong><span>VIEWS</span></div>
+<div class="stat"><strong>7.8K</strong><span>WATCH HOURS</span></div>
+<div class="stat"><strong>200+</strong><span>SUBSCRIBERS</span></div>
 </div>
-
-<div class="stat">
-<strong>7.8K</strong>
-<span>WATCH HOURS</span>
+<a class="link" href="https://youtu.be/cFmQ9YCNBuY" target="_blank" rel="noopener">Watch Project →</a>
 </div>
-
-<div class="stat">
-<strong>200+</strong>
-<span>SUBSCRIBERS</span>
-</div>
-
-</div>
-
-<a
-class="link"
-href="https://youtu.be/cFmQ9YCNBuY"
-target="_blank"
-rel="noopener"
->
-Watch Project →
-</a>
-
-</div>
-
 </article>
-
 
 <!-- YOUTUBE: CASINO -->
-
 <article class="card">
-
 <div class="media">
 <a href="https://youtu.be/zkVD7xqulzM" target="_blank" rel="noopener">
-<img
-src="assets/casino-17k.jpg"
-alt="Hidden slot machine trick documentary"
->
+<img src="assets/casino-17k.jpg" alt="Hidden slot machine trick documentary">
 </a>
 </div>
-
 <div class="cardbody">
-
-<div class="label">
-AI DOCUMENTARY • CASINO STORY
-</div>
-
-<h3>
-How a Player Used a Hidden Slot Machine Trick and Won Millions
-</h3>
-
-<p>
-A 29-minute AI-generated documentary focused on mystery, investigation and cinematic storytelling.
-</p>
-
+<div class="label">AI DOCUMENTARY • CASINO STORY</div>
+<h3>How a Player Used a Hidden Slot Machine Trick and Won Millions</h3>
+<p>A 29-minute AI-generated documentary focused on mystery, investigation and cinematic storytelling.</p>
 <div class="stats">
-
-<div class="stat">
-
-<strong>17K+</strong>
-<span>VIEWS</span>
-
+<div class="stat"><strong>17K+</strong><span>VIEWS</span></div>
+<div class="stat"><strong>3.8K</strong><span>WATCH HOURS</span></div>
+<div class="stat"><strong>140+</strong><span>SUBSCRIBERS</span></div>
 </div>
-
-<div class="stat">
-
-<strong>3.8K</strong>
-<span>WATCH HOURS</span>
-
+<a class="link" href="https://youtu.be/zkVD7xqulzM" target="_blank" rel="noopener">Watch Project →</a>
 </div>
-
-<div class="stat">
-
-<strong>140+</strong>
-<span>SUBSCRIBERS</span>
-
-</div>
-
-</div>
-
-<a
-class="link"
-href="https://youtu.be/zkVD7xqulzM"
-target="_blank"
-rel="noopener"
->
-Watch Project →
-</a>
-
-</div>
-
 </article>
 
-
 </div>
-
 </div>
-
 </section>
-
 
 <section class="section" id="services">
-
 <div class="container">
-
 <div class="section-head">
-
 <div>
-
 <div class="label">What I create</div>
-
-<h2>
-AI video built for real clients.
-</h2>
-
+<h2>AI video built for real clients.</h2>
 </div>
-
 </div>
-
 
 <div class="servicegrid">
-
 <div class="service">
-
 <strong>AI UGC & Ads</strong>
-
-<p>
-Scroll-stopping social ads, UGC-style content and product promotions.
-</p>
-
+<p>Scroll-stopping social ads, UGC-style content and product promotions.</p>
 </div>
-
-
 <div class="service">
-
 <strong>Product Commercials</strong>
-
-<p>
-Cinematic AI commercials and product-focused visual campaigns.
-</p>
-
+<p>Cinematic AI commercials and product-focused visual campaigns.</p>
 </div>
-
-
 <div class="service">
-
 <strong>YouTube Content</strong>
-
-<p>
-Long-form documentaries, storytelling and faceless channel production.
-</p>
-
+<p>Long-form documentaries, storytelling and faceless channel production.</p>
 </div>
-
-
 <div class="service">
-
 <strong>Short-Form Video</strong>
-
-<p>
-Reels, Shorts and creative AI stories designed for social platforms.
-</p>
-
+<p>Reels, Shorts and creative AI stories designed for social platforms.</p>
 </div>
-
 </div>
-
 </div>
-
 </section>
 
-
 <section class="section alt">
-
 <div class="container">
-
 <div class="section-head">
-
 <div>
-
 <div class="label">Creative range</div>
-
-<h2>
-Short-form AI storytelling.
-</h2>
-
+<h2>Short-form AI storytelling.</h2>
 </div>
-
-<p>
-A horror short demonstrating a different visual style and narrative approach.
-</p>
-
+<p>A horror short demonstrating a different visual style and narrative approach.</p>
 </div>
-
 
 <div class="grid">
-
 <article class="card">
-
 <div class="media vertical">
-
-<video
-controls
-preload="metadata"
-poster="assets/ai-horror-short.jpg"
-playsinline
->
-
-<source
-src="assets/ai-horror-short.mp4"
-type="video/mp4"
->
-
+<video controls preload="metadata" poster="assets/ai-horror-short.jpg" playsinline>
+<source src="assets/ai-horror-short.mp4" type="video/mp4">
 </video>
-
 </div>
-
 <div class="cardbody">
-
-<div class="label">
-AI SHORT FILM
-</div>
-
-<h3>
-AI Horror Story
-</h3>
-
-<p>
-A ~56-second AI-generated horror story combining atmospheric visuals, character scenes and cinematic editing.
-</p>
-
+<div class="label">AI SHORT FILM</div>
+<h3>AI Horror Story</h3>
+<p>A ~56-second AI-generated horror story combining atmospheric visuals, character scenes and cinematic editing.</p>
 <div class="meta">
-
 <span class="pill">Storytelling</span>
 <span class="pill">AI Generation</span>
 <span class="pill">Editing</span>
-
 </div>
-
 </div>
-
 </article>
-
 </div>
-
 </div>
-
 </section>
-
 
 <section class="section" id="about">
-
 <div class="container about">
-
 <div class="about-photo">
-
-<img
-src="assets/kamran-profile.png"
-alt="Kamran Tahir professional portrait"
->
-
+<img src="assets/kamran-profile.png" alt="Kamran Tahir professional portrait">
 </div>
-
-
 <div>
-
-<div class="label">
-About
+<div class="label">About</div>
+<h2>Creative production, powered by AI.</h2>
+<p>I'm Kamran Tahir, an AI Video Creator and Video Editor focused on turning concepts into polished, engaging videos. My work spans AI UGC advertising, product commercials, cinematic documentaries, YouTube storytelling and short-form content.</p>
+<p>I combine AI generation with editing, pacing, narration and visual storytelling to take an idea from concept to finished video.</p>
 </div>
-
-<h2>
-Creative production, powered by AI.
-</h2>
-
-<p>
-I'm Kamran Tahir, an AI Video Creator and Video Editor focused on turning concepts into polished, engaging videos. My work spans AI UGC advertising, product commercials, cinematic documentaries, YouTube storytelling and short-form content.
-</p>
-
-<p>
-I combine AI generation with editing, pacing, narration and visual storytelling to take an idea from concept to finished video.
-</p>
-
 </div>
-
-</div>
-
 </section>
-
 
 <section class="section alt">
-
 <div class="container">
-
 <div class="section-head">
-
 <div>
-
-<div class="label">
-Workflow
+<div class="label">Workflow</div>
+<h2>From idea to finished video.</h2>
 </div>
-
-<h2>
-From idea to finished video.
-</h2>
-
 </div>
-
-</div>
-
 
 <div class="workflow">
-
-<div class="step">
-<b>01</b>
-<span>Concept</span>
+<div class="step"><b>01</b><span>Concept</span></div>
+<div class="step"><b>02</b><span>AI Generation</span></div>
+<div class="step"><b>03</b><span>Voice & Story</span></div>
+<div class="step"><b>04</b><span>Editing</span></div>
+<div class="step"><b>05</b><span>Final Delivery</span></div>
 </div>
-
-<div class="step">
-<b>02</b>
-<span>AI Generation</span>
 </div>
-
-<div class="step">
-<b>03</b>
-<span>Voice & Story</span>
-</div>
-
-<div class="step">
-<b>04</b>
-<span>Editing</span>
-</div>
-
-<div class="step">
-<b>05</b>
-<span>Final Delivery</span>
-</div>
-
-</div>
-
-</div>
-
 </section>
 
-
 <section class="section" id="contact">
-
 <div class="container">
-
 <div class="contact">
-
-<div class="label">
-Let's work together
-</div>
-
-<h2>
-Have an idea? Let's turn it into video.
-</h2>
-
-<p>
-Looking for AI UGC ads, product commercials, YouTube documentaries or creative short-form content? Get in touch and tell me what you need.
-</p>
-
+<div class="label">Let's work together</div>
+<h2>Have an idea? Let's turn it into video.</h2>
+<p>Looking for AI UGC ads, product commercials, YouTube documentaries or creative short-form content? Get in touch and tell me what you need.</p>
 <div class="contact-actions">
-
-<a
-class="btn primary"
-href="https://wa.me/923340811117"
-target="_blank"
-rel="noopener"
->
-WhatsApp Me
-</a>
-
-<a
-class="btn secondary"
-href="mailto:Kamran.tahir11@gmail.com"
->
-Email Me
-</a>
-
+<a class="btn primary" href="https://wa.me/923340811117" target="_blank" rel="noopener">WhatsApp Me</a>
+<a class="btn secondary" href="mailto:Kamran.tahir11@gmail.com">Email Me</a>
 </div>
-
 <div class="contact-details">
-
-<span>
-WhatsApp: +92 334 0811117
-</span>
-
-<span>
-Email: Kamran.tahir11@gmail.com
-</span>
-
+<span>WhatsApp: +92 334 0811117</span>
+<span>Email: Kamran.tahir11@gmail.com</span>
 </div>
-
 </div>
-
 </div>
-
 </section>
 
 </main>
 
-
 <div class="container">
-
 <footer class="footer">
-
-<span>
-© 2026 Kamran Tahir
-</span>
-
-<span>
-AI Video Creator • Video Editor
-</span>
-
+<span>© 2026 Kamran Tahir</span>
+<span>AI Video Creator • Video Editor</span>
 </footer>
-
 </div>
 
 </body>
